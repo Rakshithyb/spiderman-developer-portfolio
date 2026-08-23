@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #050505;
+  --color-background-elevated: #0A0A0A;
+  --color-surface: #111111;
+  --color-surface-elevated: #171717;
+  --color-surface-soft: #1D1D1D;
+
+  --color-border: #262626;
+  --color-border-strong: #3A3A3A;
+
+  --color-foreground: #F5F5F5;
+  --color-text-secondary: #B8B8B8;
+  --color-text-muted: #777777;
+  --color-text-inverse: #050505;
+
+  --color-accent: #E3262E;
+  --color-accent-hover: #FF3B43;
+  --color-accent-soft: rgba(227, 38, 46, 0.16);
+  --color-accent-border: rgba(227, 38, 46, 0.55);
+
+  --color-tech-blue: #2F80ED;
+  --color-tech-blue-soft: rgba(47, 128, 237, 0.14);
+  --color-tech-blue-border: rgba(47, 128, 237, 0.45);
+
+  --color-success: #22C55E;
+  --color-success-soft: rgba(34, 197, 94, 0.14);
+  --color-warning: #F59E0B;
+  --color-warning-soft: rgba(245, 158, 11, 0.14);
+  --color-error: #EF4444;
+  --color-error-soft: rgba(239, 68, 68, 0.14);
+  --color-info: #3B82F6;
+  --color-info-soft: rgba(59, 130, 246, 0.14);
+
+  --font-display: var(--font-archivo-black), var(--font-space-grotesk), "Bebas Neue", Impact, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "Space Mono", monospace;
+  --font-body: var(--font-inter), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    @apply font-sans;
+  }
+}
